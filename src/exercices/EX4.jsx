@@ -76,7 +76,7 @@ function Calculatrice() {
         }
         } />
 
-        <p> Résultat: {resultat}</p>
+        <p> Résultat: {resUltat}</p>
         <p> {message}</p>
     </form>
     </>

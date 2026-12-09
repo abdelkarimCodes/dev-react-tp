@@ -5,6 +5,7 @@ import x from "./assets/hero.png"
 import { EX3 } from "./exercices/EX3.jsx"
 import DoomsdayCalculator from "./doomsdayAlg.jsx"
 import EX4 from "./exercices/EX4.jsx"
+import EX5 from "./exercices/EX5.jsx"
 
 function App(){
   return(
@@ -33,12 +34,16 @@ function App(){
         ]} />
 
         <EX3 c={0} m='hello'/> 
-        <DoomsdayCalculator/>*/}
-        {/* <EX4.Inscription/>
+        <DoomsdayCalculator/>
+
+        <EX4.Inscription/>
         <EX4.Password/>
         <EX4.Calculatrice/>
         <EX4.Equation/>
         <EX4.Range/> */}
+
+        <EX5.Users/>
+        <EX5.Inscription/>
     </>
   )
 }
